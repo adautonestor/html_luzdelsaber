@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200;400;600&family=Prompt:wght@100;300;500&display=swap');
+body{
+	/*RGB - Red, Green, Blue*/
+	font-family: 'Prompt','Oswald','arial';
+	font-weight: 300;
+}
+.top{
+	background-color: #0A40BD;
+	height: 100px;
+	/*width: 50%;*/
+/*color: #FFC300;
+	padding: 4px;*/
+	padding-right: 50px;
+}
+.top  a{
+	color: #bababa;
+	display: inline-block;
+	border: 2px solid #585753;
+	font-size: 16px;
+	width: 30px !important;
+	text-align: center !important;
+	padding: 4px; /*4px 8px 15px 1px*/
+	border-radius: 4px;
+}
+.top1{
+/*	background-color: #0A1764;*/
+	/*width: 50%;*/
+	color: #FFC300;
+	padding: 4px;
+	font-size: 30px;
+	text-align: left;
+	padding-right: 50px;
+	float: left;
+}
+.top1 > img{
+	width: 40%;
+	display:  inline-block;
+}
+.top2{
+	/*background-color: #0A1764;*/
+	width: 50%;
+	color: #FFC300;
+	padding: 4px;
+	font-size: 30px;
+	text-align: right;
+	padding-right: 50px;
+	float: right;
+}
+/*es para cuando se pasa el mouse por el grafico o elemento  se hace visible*/
+.top  a:hover{
+	border: 2px solid yellow;
+	color: yellowgreen;
+}
+
+ 
+.pie {
+  background-color: #0A1764;
+}
+.pie > a{
+color: #FFC300;
+}
+form{
+	display: inline-block;
+} /*se ajusta a su ubicacion*/
+input{
+	border:1px solid white;
+	border-radius:
+	-webkit-border-top-left-radius: 3px;
+	-webkit-border-bottom-left-radius: 3px;
+	-moz-border-radius-topleft: 3px;
+	-moz-border-radius-bottomleft: 3px;
+	border-top-left-radius: 3px;
+	border-bottom-left-radius: 3px; 
+}
+button{
+	background-color: #fd8800;
+	border: 1px solid #fd8800;
+	-webkit-border-top-right-radius: 3px;
+	-webkit-border-bottom-right-radius: 3px;
+	-moz-border-radius-topright: 3px;
+	-moz-border-radius-bottomright: 3px;
+	border-top-right-radius: 3px;
+	border-bottom-right-radius: 3px;
+}
+button:hover{
+	cursor: pointer;
+}
+header{
+	font-family: 'Oswald';
+	font-weight: 200;
+}
+.cabeza1{
+	float: right;
+}
+.mitad{
+	display: inline-block;
+	width: 100%;
+}
+.cuarta{
+	background: #0A1764;
+	display: inline-block;
+	width: 15%;
+}
+.centrado{
+	text-align: center;
+}
+.izquierda{
+	text-align: left;
+}
+.derecha{
+	text-align: right;
+}
+.btnHeader{
+	background-color: #7fbc05;
+	color: #eee;
+	padding: 8px 30px;
+	font-weight: 400;
+	border-radius: 8px;
+	text-decoration: none;
+	/*border-bottom: 5px solid red;*/
+}
+.btnHeader:hover{
+	color:white;
+}
+
+.fondo1 {
+	background: #FDFBC9;
+	padding: 10px;}
+
+.pie2{
+	width: 100%;
+	height: 100px;
+	background: #1D5DCB;
+	position: relative;
+	text-align: center;
+	top: 60px;
+	color: #b1b1b1;
+	padding: 20px;
+}
+.pie3{
+	width: 33%;
+	float: left;
+}
+.volver{
+	position: absolute;
+	bottom: 20px;
+	right: 20px;
+	color: #EAE717;
+	background-color: #EA1741;
+	padding: 10px 20px 10px 20px;
+	border-radius: 8px;
+}
+.volver > a{
+	color: #EAE717;
+}
+.volver:hover{
+	background: #F16D56;
+}
+.slider{
+	background-image: url(../img/docentes2.png);
+/*	background-position: 0px -150px;*/
+	background-size: 80%;
+	background-position: center ;
+	background-repeat: no-repeat;
+	width: 100%;
+	height: 400px;
+	vertical-align: bottom;
+	color: white;
+	position: relative;
+}
+.navSlider{
+	display: inline-block;
+	position: absolute;
+	bottom: -30px;
+	background: #062C83;
+	margin-left: 100px;
+	margin-right: 100px;
+	left: 0;
+	right: 0;
+	text-align: center;
+	height: 60px;
+	font-size: 20px;
+	border-radius: 10px
+}
+.navSlider > a{
+	display: inline-block;
+	color: white;
+	padding: 20px;
+	text-decoration: none;
+	/*line-height: 60px;*/
+}
+.navSlider > a:hover{
+	color: #ff860d;
+}
+.slider > .texto {
+	display: inline-block;
+	font-size: 30px;
+	font-weight: normal;
+	left: 20px;
+	bottom: 50px;
+	position: absolute;
+	background: rgba(0,0,0,0.7);
+	border-radius: 20px;
+	padding: 10px 20px;
+}
+.texto > span{
+	font-size: 20px;
+}
+h2{
+ color: red;
+	}
+	h3{
+		color: blue;
+	}
+	h5{
+		color: #900C3F;
+	}
+	h6{
+		color: #FF5733;
+	}
+.divmitad{
+	width: 30%;
+}
+.margendiv{
+	margin: 50px;
+}

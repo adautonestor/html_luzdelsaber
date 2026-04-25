@@ -1,0 +1,156 @@
+* {
+	margin: 0;
+	padding: 0;
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+body{
+	background: #F7FABD  ;
+}
+.menu_bar{
+	display: none;
+
+}
+header{
+	width: 100%;
+}
+header nav{
+	width: 90%;
+	max-width: 1000px;
+	margin: 20px auto;
+	background: #050873;
+	z-index: 1000;
+}
+header nav ul{
+	/*overflow: hidden;*/
+	list-style: none;
+}
+header nav ul li{
+	/*float: left;*/
+	display: inline-block;
+	position: relative;
+}
+header nav ul li a:hover {
+	background: #FFC300;
+	color: #757574;
+}
+header nav ul li a{
+	color: #F9D833 ;
+	padding: 20px;
+	display: block;
+	text-decoration: none;
+
+}
+header nav ul li a span {
+	margin-right: 10px;
+}
+header nav ul li:hover .children {
+	display: block;
+}
+header nav ul li .children{
+	display: none;
+	background: #0C104F;
+	position: absolute;
+width: 150%;
+	z-index: 1000;
+}
+header nav ul li .children li{
+	display: block;
+	overflow: hidden;
+	border-bottom: 1px solid rgba(255,255,255,.5);
+}
+header nav ul li .children li a{
+	display: block;
+}
+header nav ul li .children li a span{
+	float: right;
+	position: relative;
+	top: 3px;
+	margin-right: 0;
+	margin-left: 10px;
+}
+header nav ul li .caret{
+	position: relative;
+	top: 3px;
+	margin-left: 10px;
+	margin-right: 0px;
+}
+@media screen and (max-width:800px) {
+ body {
+ 	padding-top: 80px;
+ }
+ .menu_bar {
+ 	display: block;
+ 	width: 100%;
+ 	position: fixed;
+ 	top: 0;
+ 	background: #ccc;
+   }
+.menu_bar .bt-menu{
+ 	display: block;
+ 	padding: 20px;
+ 	background: #050873;
+ 	color: #F9D833;
+ 	overflow: hidden;
+  	text-decoration: none;
+ 	font-weight: bold;
+ 	font-size: 25px;
+	-webkit-box-sizing: border-box;
+ 	-moz-box-sizing:border-box ;
+ 	box-sizing:border-box;
+ }
+.menu_bar span {
+ 	float: rigth;
+ 	font-size: 40px;
+ }
+
+ header nav{
+ 	width: 80%;
+ 	height: calc(100%-80px);
+    position: fixed;
+    right: 100%;
+    margin: 0;
+    overflow: scroll;
+ 	
+ }
+ header nav ul li{
+ 	display: block;
+ 	/*float: none;*/
+ 	border-bottom:1px solid rgba(255,255,255,.3);
+ }
+ header nav ul li a{
+ 	display: block;
+ }
+ header nav ul li:hover .children{
+	display: none;
+}
+  header nav ul li .children{
+ 	width: 100%;
+ 	position: relative;
+ 	 }
+ header nav ul li .children li a{
+ 	margin-left: 20px;
+ }
+ header nav ul li .caret{
+ 	float: right;
+ }
+
+ }
+.bar_superior{
+	background: #050873;
+/*	margin: 0;*/
+	color: #F9D833 ;
+	padding: 10px;
+	top: 0;
+	position: fixed;
+	width: 100%;
+	font-weight: bold;
+ 	
+
+}
+.bar_superior > span{
+	float: right;
+margin: 20px;
+padding: 10px;
+}
