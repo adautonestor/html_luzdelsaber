@@ -224,3 +224,150 @@ h2{
 .margendiv{
 	margin: 50px;
 }
+/* =========================================================
+   POLÍTICA DE BECAS (informes.html)
+   Colores tomados de la web: azul #062C83 (menú),
+   amarillo #FFC300 (logo) y azul #1D5DCB (pie de página)
+   ========================================================= */
+.becas{
+	--becas-azul: #062C83;
+	--becas-amarillo: #FFC300;
+	--becas-azul-claro: #EEF3FC;
+	--becas-borde: #D5DFF2;
+	max-width: 850px;
+	margin: 10px 0 30px;
+}
+.becas p.intro{
+	text-align: justify;
+	margin-bottom: 18px;
+}
+.becas table{
+	width: 100%;
+	border-collapse: separate;
+	border-spacing: 0;
+	border: 1px solid var(--becas-borde);
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 4px 14px rgba(6,44,131,.08);
+}
+.becas thead th{
+	background: var(--becas-azul);
+	color: #fff;
+	text-align: left;
+	padding: 14px 18px;
+	font-weight: 500;
+	letter-spacing: .3px;
+	border-bottom: 4px solid var(--becas-amarillo);
+}
+.becas tbody td{
+	padding: 12px 18px;
+	border-top: 1px solid var(--becas-borde);
+	vertical-align: middle;
+}
+.becas tbody tr:nth-child(even) td{ background: var(--becas-azul-claro); }
+.becas tbody tr:hover td{ background: #FFF6D6; }
+.becas tr.grupo td{
+	background: #fff !important;
+	color: var(--becas-azul);
+	font-weight: 500;
+	font-size: .82rem;
+	text-transform: uppercase;
+	letter-spacing: .8px;
+	padding: 10px 18px;
+}
+.becas tr.grupo i{ color: var(--becas-amarillo); margin-right: 6px; }
+.becas .pct{
+	display: inline-block;
+	min-width: 58px;
+	padding: 3px 10px;
+	margin-right: 8px;
+	border-radius: 20px;
+	background: var(--becas-azul);
+	color: #fff;
+	font-weight: 500;
+	text-align: center;
+}
+.becas .pct.total{ background: var(--becas-amarillo); color: var(--becas-azul); }
+.becas .nota{ font-size: .9rem; color: #555; }
+
+/* Celular: cada fila se convierte en una tarjeta */
+@media (max-width: 600px){
+	.becas table, .becas tbody, .becas tr, .becas td{ display: block; width: 100%; }
+	.becas thead{ display: none; }
+	.becas table{ border: none; box-shadow: none; }
+	.becas tbody tr{
+		margin-bottom: 12px;
+		border: 1px solid var(--becas-borde);
+		border-radius: 10px;
+		overflow: hidden;
+	}
+	.becas tbody tr td{ border-top: none; background: #fff !important; }
+	.becas tbody tr td:first-child{ font-weight: 500; padding-bottom: 4px; }
+	.becas tbody tr td:last-child{ padding-top: 0; }
+	.becas tr.grupo{ border: none !important; margin: 18px 0 6px; }
+	.becas tr.grupo td{ padding: 0; }
+}
+
+/* =========================================================
+   CABECERA (franja azul con redes + franja amarilla)
+   Igual a la de la página de inicio
+   ========================================================= */
+.cabecera{
+	font-family: 'Oswald', sans-serif;
+	font-weight: 200;
+}
+.cabecera-redes{
+	background-color: #091977;
+	padding: 4px 50px 4px 4px;
+	text-align: right;
+}
+.cabecera-redes a{
+	display: inline-block;
+	color: #bababa;
+	border: 2px solid #585753;
+	font-size: 14px;
+	width: 28px;
+	height: 28px;
+	line-height: 22px;
+	text-align: center;
+	border-radius: 4px;
+	text-decoration: none;
+}
+.cabecera-redes a:hover{
+	border: 2px solid red;
+	color: white;
+}
+.cabecera-franja{
+	background: yellow;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 15px;
+	padding: 20px 0 20px 4px;
+}
+.cabecera-titulo{
+	color: #0062C6;
+	font-size: 2rem;
+	font-weight: 400;
+	flex: 1 1 50%;
+}
+.cabecera-boton{
+	flex: 1 1 40%;
+	text-align: center;
+}
+.cabecera .btnHeader{
+	display: inline-block;
+	background-color: #057fbc;
+	color: #eee;
+	padding: 8px 30px;
+	font-weight: 400;
+	border-radius: 8px;
+	text-decoration: none;
+}
+.cabecera .btnHeader:hover{ color: white; }
+
+@media (max-width: 600px){
+	.cabecera-redes{ padding-right: 10px; }
+	.cabecera-titulo{ font-size: 1.5rem; text-align: center; }
+}
